@@ -33,9 +33,9 @@
 ### ⏱ Coding Statistics
 
 <!--START_SECTION:waka-->
-![WakaTime Coding Dashboard](./assets/stats/wakatime-overview.svg?v=202612090350)
+![WakaTime Coding Dashboard](./assets/stats/wakatime-overview.svg?v=202612100745)
 
-![WakaTime Weekly Breakdown](./assets/stats/wakatime-breakdown.svg?v=202612090350)
+![WakaTime Weekly Breakdown](./assets/stats/wakatime-breakdown.svg?v=202612100745)
 <!--END_SECTION:waka-->
 
 [个人网站](https://blog.ayatsukinora.org.cn)
