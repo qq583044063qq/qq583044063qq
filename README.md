@@ -12,17 +12,17 @@
 
 ### 📊 GitHub Statistics
 
-![Top Languages](./assets/stats/top-langs.svg?v=20261231002843)
+![Top Languages](./assets/stats/top-langs.svg?v=20270101004142)
 
-![GitHub Stats](./assets/stats/github-stats.svg?v=20261231002843)
+![GitHub Stats](./assets/stats/github-stats.svg?v=20270101004142)
 
 ### 🔥 Contribution Streak
 
-![GitHub Streak](./assets/stats/contribution-streak.svg?v=20261231002848)
+![GitHub Streak](./assets/stats/contribution-streak.svg?v=20270101004149)
 
 ### 📈 Recent Contribution Activity
 
-![Contribution Activity](./assets/stats/activity-graph.svg?v=20261231002843)
+![Contribution Activity](./assets/stats/activity-graph.svg?v=20270101004142)
 
 ### 📺 Bilibili
 
